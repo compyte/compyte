@@ -1,3 +1,1 @@
-## Hi there 👋
-
 Hello World
